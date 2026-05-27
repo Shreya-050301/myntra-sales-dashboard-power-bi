@@ -1,4 +1,4 @@
-# 🛍️ Myntra Sales Analytics Dashboard — Power BI
+# Myntra Sales Analytics Dashboard — Power BI
 
 An interactive Power BI dashboard analyzing Myntra's e-commerce performance across sales, products, customers, and operations — delivering actionable retail insights through dynamic visualizations and interactive filtering.
 
